@@ -271,7 +271,7 @@ def call(){
                         docker{
                             image 'sphinxdoc/sphinx-latexpdf'
                             label 'linux && docker && x86'
-                            args "--label=purpose=ci --label \"JOB_NAME=\$JOB_NAME\" --label \"absoluteUrl=${currentBuild.absoluteUrl}\" --label \"BUILD_NUMBER=${currentBuild.number}\" --mount source=python-tmp-speedwagon,target=/tmp --tmpfs /ci_temp:exec -e UV_PROJECT_ENVIRONMENT=/ci_temp/venv"
+                            args "--label=purpose=ci --label \"JOB_NAME=\$JOB_NAME\" --label \"absoluteUrl=${currentBuild.absoluteUrl}\" --label \"BUILD_NUMBER=${currentBuild.number}\" --mount source=python-tmp-speedwagon,target=/tmp --tmpfs /ci_temp:exec -e UV_PROJECT_ENVIRONMENT=/ci_temp/venv --tmpfs /.local/share/uv:exec"
                         }
                 }
                 options {
