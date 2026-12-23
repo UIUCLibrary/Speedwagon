@@ -1,5 +1,5 @@
 {
-  "default_python_version": "3.11",
+  "default_python_version": "3.14",
   "supporting": {
     "pythonVersions": [
       "3.11",

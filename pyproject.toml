@@ -64,7 +64,7 @@ lint = [
     "pylint",
     "ruff"
 ]
-docs = ["sphinx", "sphinx-argparse"]
+docs = ["sphinx; python_version>'3.12'", "sphinx-argparse; python_version>'3.12'"]
 test = ["pytest", "pytest-mock"]
 test-gui = [
     {include-group = "test"},
